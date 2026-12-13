@@ -115,7 +115,7 @@ Edit `js/photos-data.js`. Put image files in `images/photography/`.
 
 The wall is a shortest-column masonry. Wide screens use four columns with uneven widths, tablets two, and a narrow phone one. Gaps are 8px. Photos keep their real aspect ratio. The order is shuffled on each load. Shuffle builds a new order and a new set of column widths. The sidebar filters to All, Concert, Landscape, Fine Art, Portraits, Wedding, or Instagram, and writes that choice into the URL hash. The fullscreen viewer (previous, next, Escape) steps through the photos currently on screen.
 
-Leave `photos` empty until a picture is ready. The public page then keeps the sidebar, the short note, and `@d_bollwerk`. On localhost, or `?preview=1`, an empty list shows about twenty sample tiles across the five categories so the masonry, filter, shuffle, and viewer can be checked.
+`photos` currently lists the approved `@d_bollwerk` stills in `images/photography/instagram/`. Add the next finished picture the same way. If `photos` is empty, the public page keeps the sidebar, the short note, and `@d_bollwerk`. On localhost, or `?preview=1`, an empty list shows about twenty sample tiles across the five categories so the masonry, filter, shuffle, and viewer can be checked.
 
 ## Local preview
 
@@ -125,4 +125,4 @@ From the repository root:
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000/`, `/film/`, `/commercial/`, `/lab/`, and `/photography/`. Localhost shows preview breakdowns, Lab frames, and photography sample tiles. Add `?preview=1` on any host to force that. Any other hostname, including danbollwerk.com, hides those until real shots, media, or photos are in the data files.
+Open `http://localhost:8000/`, `/film/`, `/commercial/`, `/lab/`, and `/photography/`. Localhost shows preview breakdowns and Lab frames. Photography shows the pictures in `js/photos-data.js` on every host. An empty photo list, on localhost or `?preview=1`, shows sample tiles instead. Add `?preview=1` on any host to force preview breakdowns and Lab frames. Any other hostname, including danbollwerk.com, hides unfinished shot breakdowns and empty Lab frames.
