@@ -1,0 +1,75 @@
+# Dan Bollwerk
+
+Static portfolio for GitHub Pages. No build step. Edit the files and push.
+
+## Pages
+
+| Page | Path |
+| --- | --- |
+| Reel | `/` |
+| Film | `/film/` |
+| Commercial | `/commercial/` |
+| Lab | `/lab/` |
+
+Shared styles live in `css/styles.css`. Reel behavior lives in `js/reel-player.js`.
+
+Body copy, shot descriptions, and Lab write-ups use the system sans. Page titles use Cormorant Garamond. IBM Plex Mono is only for timecodes, kickers, metadata labels, and tool or status tags.
+
+## Reels and shot breakdowns
+
+Edit `js/reels-data.js` only. You do not need to change the HTML to swap a Vimeo id or paste timecodes.
+
+- `featured` — home page player
+- `film` — `/film/`
+- `commercial` — `/commercial/`
+
+Each reel has:
+
+- `vimeoId` — the number from the Vimeo URL
+- `label` — name shown on the player
+- `note` — one line under the page title (Film and Commercial)
+- `shots` — the breakdown
+
+Home and Film currently share the previs reel `1166152361` and the same `previsShots` array. When the new Film cut is ready, set `film.vimeoId` and give `film.shots` its own array. Leave `previsShots` alone if the home page should keep the current reel.
+
+Commercial is the 2015 archive reel `131703170`.
+
+### A shot
+
+```js
+{
+  label: "Shot name",
+  startSeconds: 75.5,   // 1:15.5  →  minutes * 60 + seconds
+  endSeconds: 90,       // exclusive; the next shot usually starts here
+  role: "What Dan did on this shot",
+  tools: "Tools used"
+}
+```
+
+The live readout listens to playhead, seek, and pause. Clicking a row seeks the player to `startSeconds`. The sheet prints whole seconds; the seek uses the exact value.
+
+Placeholder rows are labeled `Placeholder Shot NN — Replace with real breakdown` so the UI can be tried before a real lineup exists. Replace them with real shots. Do not leave invented film titles, clients, studios, or descriptions in the list.
+
+## Film and commercial cards
+
+Edit the articles in `film/index.html` and `commercial/index.html`. Each card has a still/clip slot and Role / Credits lines. Replace a card only when the project is real.
+
+To add a still, put the file in `img/` and replace the slot text with:
+
+```html
+<img src="/img/your-file.jpg" alt="Short description of the still">
+```
+
+## Lab
+
+Edit the articles in `lab/index.html`. Keep the status as one of: `In Progress`, `Study`, `Planned` (classes `status-progress`, `status-study`, `status-planned`). Tool tags are the list under the description. The last line of each card is a slot for a future still, video, or write-up.
+
+## Local preview
+
+From the repository root:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000/`, `/film/`, `/commercial/`, and `/lab/`.

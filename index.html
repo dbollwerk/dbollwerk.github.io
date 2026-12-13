@@ -3,260 +3,142 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dan Bollwerk — Previsualization Artist & AI Creative, Los Angeles">
+  <meta name="description" content="Dan Bollwerk — Previsualization Artist, AI Creative, and Virtual Production. Los Angeles.">
+  <meta name="author" content="Dan Bollwerk">
+  <meta name="theme-color" content="#080808">
   <title>Dan Bollwerk</title>
+  <link rel="canonical" href="https://danbollwerk.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg:            #080808;
-      --text-primary:  #e8e2d4;
-      --text-secondary:#5e5a55;
-      --accent:        #b89a6e;
-      --border:        rgba(232,226,212,0.07);
-      --nav-h:         60px;
-    }
-
-    html, body {
-      background: var(--bg);
-      color: var(--text-primary);
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 300;
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-
-    /* ── NAV ── */
-    nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      height: var(--nav-h);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 44px;
-      z-index: 100;
-      background: rgba(8,8,8,0.90);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-      opacity: 0;
-      animation: fadeIn 0.7s ease forwards 0.1s;
-    }
-
-    .nav-name {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 400;
-      font-size: 1rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--text-primary);
-      text-decoration: none;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 36px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 0.62rem;
-      font-weight: 400;
-      letter-spacing: 0.20em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-      text-decoration: none;
-      transition: color 0.25s;
-    }
-
-    .nav-links a:hover { color: var(--text-primary); }
-
-    /* ── HERO ── */
-    .hero {
-      padding: calc(var(--nav-h) + 36px) 44px 0;
-      opacity: 0;
-      animation: fadeUp 0.9s ease forwards 0.35s;
-    }
-
-    .reel-wrapper {
-      position: relative;
-      width: 100%;
-      padding-bottom: 56.25%;
-      background: #0f0f0f;
-      overflow: hidden;
-    }
-
-    .reel-wrapper iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: none;
-    }
-
-    /* ── IDENTITY ── */
-    .identity {
-      display: flex;
-      align-items: center;
-      gap: 0;
-      padding: 44px 44px 0;
-      opacity: 0;
-      animation: fadeUp 0.9s ease forwards 0.65s;
-    }
-
-    .identity-name {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 300;
-      font-size: clamp(2.4rem, 4.5vw, 4.2rem);
-      letter-spacing: -0.015em;
-      line-height: 1;
-      color: var(--text-primary);
-    }
-
-    .identity-rule {
-      width: 1px;
-      height: 2.8rem;
-      background: var(--border);
-      margin: 0 36px;
-      flex-shrink: 0;
-    }
-
-    .identity-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .identity-meta span {
-      display: block;
-      font-size: 0.59rem;
-      font-weight: 400;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-      line-height: 1;
-    }
-
-    .identity-meta .hi {
-      color: var(--accent);
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      margin-top: 88px;
-      padding: 26px 44px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      opacity: 0;
-      animation: fadeIn 0.8s ease forwards 1.0s;
-    }
-
-    .footer-copy {
-      font-size: 0.58rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 28px;
-    }
-
-    .footer-links a {
-      font-size: 0.58rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-      text-decoration: none;
-      transition: color 0.25s;
-    }
-
-    .footer-links a:hover { color: var(--accent); }
-
-    /* ── KEYFRAMES ── */
-    @keyframes fadeIn {
-      to { opacity: 1; }
-    }
-
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(14px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 680px) {
-      nav { padding: 0 20px; }
-      .nav-links { gap: 18px; }
-
-      .hero { padding-left: 20px; padding-right: 20px; padding-top: calc(var(--nav-h) + 24px); }
-
-      .identity {
-        padding: 28px 20px 0;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-      }
-
-      .identity-rule { display: none; }
-
-      footer {
-        padding: 24px 20px;
-        flex-direction: column;
-        gap: 16px;
-        text-align: center;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
+  <a class="skip" href="#content">Skip to content</a>
 
-  <nav>
+  <nav class="site-nav" aria-label="Primary">
     <a class="nav-name" href="/">Dan Bollwerk</a>
     <ul class="nav-links">
-      <li><a href="/work/">Work</a></li>
-      <li><a href="/blog/">Blog</a></li>
-      <li><a href="/photography/">Photography</a></li>
-      <li><a href="/music/">Music</a></li>
+      <li><a href="/" aria-current="page">Reel</a></li>
+      <li><a href="/film/">Film</a></li>
+      <li><a href="/commercial/">Commercial</a></li>
+      <li><a href="/lab/">Lab</a></li>
       <li><a href="mailto:dan@danbollwerk.com">Contact</a></li>
     </ul>
   </nav>
 
-  <main>
-    <section class="hero">
-      <div class="reel-wrapper">
-        <iframe
-          src="https://player.vimeo.com/video/1166152361?autoplay=0&title=0&byline=0&portrait=0&color=b89a6e&dnt=1"
-          allow="autoplay; fullscreen; picture-in-picture"
-          allowfullscreen
-          title="Dan Bollwerk — Previsualization Reel">
-        </iframe>
+  <main class="page" id="content">
+    <section class="reel-stage" data-reel="featured" aria-label="Featured demo reel">
+      <div class="player-shell">
+        <div class="player-title">
+          <p class="reel-kicker" data-reel-kicker>Featured Demo Reel</p>
+        </div>
+        <div class="reel-media">
+          <iframe
+            src="https://player.vimeo.com/video/1166152361?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;color=b89a6e&amp;dnt=1"
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            title="Dan Bollwerk — Featured demo reel">
+          </iframe>
+        </div>
+        <div class="live-bar">
+          <button type="button" class="live-toggle" data-live-toggle aria-pressed="true" aria-controls="live-tc live-readout">
+            <span class="switch" aria-hidden="true"><span class="switch-thumb"></span></span>
+            <span class="live-toggle-label">Live Breakdown: <span data-live-state>ON</span></span>
+          </button>
+          <p class="live-tc" id="live-tc" data-live-tc>
+            <span class="tc-key">TC</span>
+            <span data-timecode>00:00</span>
+            <span class="tc-state" data-play-state>Ready</span>
+          </p>
+        </div>
+        <div class="live-panel" id="live-readout" data-live-panel>
+          <div data-live-shot>
+            <p class="shot-kicker" data-shot-kicker>Shot</p>
+            <p class="live-label" data-shot-label>—</p>
+            <p class="live-range" data-shot-range>—</p>
+            <dl class="live-meta">
+              <div>
+                <dt>Role</dt>
+                <dd data-shot-role>—</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd data-shot-tools>—</dd>
+              </div>
+            </dl>
+          </div>
+          <p class="live-empty" data-live-empty hidden>No breakdown covers this timecode.</p>
+        </div>
       </div>
+
+      <details class="sheet" open>
+        <summary>
+          <span class="summary-title">Full Breakdown Sheet</span>
+          <span class="sheet-count" data-shot-count></span>
+          <span class="sheet-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="shot-head" aria-hidden="true">
+          <span>Timecode</span>
+          <span>Shot</span>
+          <span>Role</span>
+          <span>Tools</span>
+        </div>
+        <ul class="shot-list" data-shot-list></ul>
+        <noscript>
+          <p class="sheet-empty">Turn on JavaScript to load the shot sheet and seek the reel.</p>
+        </noscript>
+      </details>
     </section>
 
-    <div class="identity">
+    <section class="identity" aria-label="Identity">
       <h1 class="identity-name">Dan Bollwerk</h1>
-      <div class="identity-rule"></div>
-      <div class="identity-meta">
+      <div class="identity-rule" aria-hidden="true"></div>
+      <p class="identity-meta">
         <span>Previsualization Artist</span>
-        <span class="hi">AI Creative &middot; Virtual Production</span>
+        <span class="hi">AI Creative · Virtual Production</span>
         <span>Los Angeles</span>
+      </p>
+    </section>
+
+    <section class="doors-section" aria-labelledby="index-heading">
+      <h2 id="index-heading" class="kicker">Index</h2>
+      <div class="doors">
+        <a class="door" href="/film/">
+          <span class="door-index">01</span>
+          <span class="door-title">Film</span>
+          <span class="door-copy">Current previs reel, with a new Film cut in progress, and room for project breakdowns.</span>
+          <span class="door-go">Open</span>
+        </a>
+        <a class="door" href="/commercial/">
+          <span class="door-index">02</span>
+          <span class="door-title">Commercial</span>
+          <span class="door-copy">2015 archive reel, shown while a new commercial cut is prepared.</span>
+          <span class="door-go">Open</span>
+        </a>
+        <a class="door" href="/lab/">
+          <span class="door-index">03</span>
+          <span class="door-title">Lab</span>
+          <span class="door-copy">Short R&amp;D and tool-learning projects outside the main reels.</span>
+          <span class="door-go">Open</span>
+        </a>
       </div>
-    </div>
+    </section>
   </main>
 
-  <footer>
-    <span class="footer-copy">&copy; 2026 Dan Bollwerk</span>
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/dbollwerk" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="https://vimeo.com/dbollwerk" target="_blank" rel="noopener noreferrer">Vimeo</a>
-    </div>
+  <footer class="site-footer">
+    <p class="footer-copy">&copy; 2026 Dan Bollwerk</p>
+    <ul class="footer-links">
+      <li><a href="mailto:dan@danbollwerk.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/danbollwerk/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://vimeo.com/dbollwerk" target="_blank" rel="noopener noreferrer">Vimeo</a></li>
+    </ul>
   </footer>
 
+  <script src="/js/reels-data.js"></script>
+  <script src="/js/reel-player.js"></script>
+  <script src="https://player.vimeo.com/api/player.js" async onload="window.initReelPlayer && window.initReelPlayer()"></script>
 </body>
 </html>
