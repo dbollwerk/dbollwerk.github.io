@@ -41,8 +41,10 @@
   var hasPlayed = false;
 
   if (!data) {
-    if (isPreview) writeEmptySheet("No reel configured for \"" + key + "\". Add it in js/reels-data.js.");
-    else omitBreakdown();
+    if (isPreview) {
+      revealBreakdown();
+      writeEmptySheet("No reel configured for \"" + key + "\". Add it in js/reels-data.js.");
+    } else omitBreakdown();
     return;
   }
 
@@ -156,13 +158,20 @@
   }
 
   function omitBreakdown() {
-    var nodes = root.querySelectorAll(".live-bar, [data-live-panel], .sheet");
+    var nodes = root.querySelectorAll("[data-reel-breakdown]");
     for (var i = 0; i < nodes.length; i++) nodes[i].remove();
   }
 
   function revealBreakdown() {
-    var nodes = root.querySelectorAll(".live-bar, [data-live-panel], .sheet");
-    for (var i = 0; i < nodes.length; i++) nodes[i].hidden = false;
+    document.documentElement.setAttribute("data-breakdown", "on");
+    var nodes = root.querySelectorAll("[data-reel-breakdown]");
+    var sheet = null;
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].hidden = false;
+      nodes[i].style.display = "";
+      if (nodes[i].classList.contains("sheet")) sheet = nodes[i];
+    }
+    if (sheet) sheet.open = true;
   }
 
   function setLive(on) {

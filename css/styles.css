@@ -75,6 +75,14 @@ a { color: inherit; }
 
 [hidden] { display: none !important; }
 
+/* The breakdown stays out of the first paint. .live-bar is display:flex and
+   .shot-head is display:grid, which would otherwise beat a plain hidden
+   attribute. reel-player sets data-breakdown="on" only for preview or a
+   reel that has real shots. */
+html:not([data-breakdown="on"]) [data-reel-breakdown] {
+  display: none !important;
+}
+
 .skip {
   position: absolute;
   left: 16px;

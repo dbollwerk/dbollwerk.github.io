@@ -93,7 +93,7 @@
             title="Dan Bollwerk — Featured demo reel">
           </iframe>
         </div>
-        <div class="live-bar" hidden>
+        <div class="live-bar" data-reel-breakdown hidden style="display:none">
           <button type="button" class="live-toggle" data-live-toggle aria-pressed="true" aria-controls="live-tc live-readout">
             <span class="switch" aria-hidden="true"><span class="switch-thumb"></span></span>
             <span class="live-toggle-label">Live Breakdown: <span data-live-state>ON</span></span>
@@ -107,7 +107,7 @@
             </span>
           </p>
         </div>
-        <div class="live-panel" id="live-readout" data-live-panel hidden>
+        <div class="live-panel" id="live-readout" data-live-panel data-reel-breakdown hidden style="display:none">
           <div data-live-shot>
             <p class="shot-kicker" data-shot-kicker>Shot</p>
             <p class="live-label" data-shot-label>—</p>
@@ -127,7 +127,7 @@
         </div>
       </div>
 
-      <details class="sheet" open hidden>
+      <details class="sheet" data-reel-breakdown hidden style="display:none">
         <summary>
           <span class="summary-title">Full Breakdown Sheet</span>
           <span class="sheet-count" data-shot-count></span>
@@ -180,7 +180,7 @@
         <a class="door" href="/photography/">
           <span class="door-index">04</span>
           <span class="door-title">Photography</span>
-          <span class="door-copy">Concerts, landscape, portraits, fine art, and weddings. The first curated series is being added.</span>
+          <span class="door-copy">Concerts, landscape, portraits, fine art, and weddings.</span>
           <span class="door-go">Open</span>
         </a>
       </div>
