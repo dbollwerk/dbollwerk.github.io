@@ -662,7 +662,7 @@ a { color: inherit; }
 .work-grid {
   display: grid;
   gap: 20px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .work-card {
@@ -705,6 +705,23 @@ a { color: inherit; }
   color: var(--text);
   text-wrap: balance;
   margin: 10px 0 10px;
+}
+
+.credit-card { height: 100%; }
+
+.credit-card h3 { font-size: 1.45rem; }
+
+.credit-card .work-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.credit-card .scope { margin-top: 16px; }
+
+.credit-card .media-reserve {
+  margin-top: auto;
+  padding-top: 16px;
 }
 
 /* ── LAB SPLIT ── */

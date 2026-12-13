@@ -27,6 +27,8 @@
  *   The sheet prints whole seconds; the player seeks to the exact startSeconds.
  *   Until a shot is real, keep the "Placeholder Shot" label. Do not invent
  *   film titles, clients, studios, or shot descriptions.
+ *   Film and commercial CREDIT CARDS are separate from these rows. Leave
+ *   every shot here as a placeholder until Dan supplies real timestamps.
  *
  * SHARED CUT
  *   Home and Film currently play the same previs reel and share `previsShots`.

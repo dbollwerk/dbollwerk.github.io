@@ -1,0 +1,233 @@
+{
+  "name": "Dan Bollwerk",
+  "title": "Senior Sequence Lead Artist, Previsualization, Layout & Virtual Production Artist",
+  "summary": "Previsualization, layout, and virtual production artist with 15+ years across feature film, virtual production, commercials, and music videos. Los Angeles / remote-friendly.",
+  "location": "Los Angeles / remote-friendly",
+  "contact": {
+    "email": "dan@danbollwerk.com"
+  },
+  "links": {
+    "website": "https://danbollwerk.com",
+    "imdb": "https://www.imdb.com/name/nm5634012/",
+    "linkedin": "https://www.linkedin.com/in/danbollwerk/",
+    "vimeo": "https://vimeo.com/dbollwerk",
+    "llms": "https://danbollwerk.com/llms.txt",
+    "llmsFull": "https://danbollwerk.com/llms-full.txt"
+  },
+  "skills": {
+    "software": [
+      "Maya",
+      "MotionBuilder",
+      "Nuke",
+      "Agisoft",
+      "After Effects",
+      "Premiere",
+      "Photoshop"
+    ],
+    "inDevelopment": [
+      "ComfyUI (3D asset generation / BGP pipeline)",
+      "Gaea (GIS/LiDAR terrain)",
+      "Unreal Engine",
+      "DaVinci Resolve"
+    ],
+    "leadership": [
+      "Team leadership and artist training",
+      "Virtual production / Simulcam / Brainbar stage support",
+      "Pipeline tool development",
+      "Technical previs and motion control blueprints"
+    ]
+  },
+  "reels": [
+    {
+      "id": "1166152361",
+      "label": "Dan Bollwerk Previs Reel 2026",
+      "url": "https://vimeo.com/1166152361",
+      "embedUrl": "https://player.vimeo.com/video/1166152361",
+      "duration": "PT2M48S",
+      "uploadDate": "2026-02-18"
+    },
+    {
+      "id": "131703170",
+      "label": "Previs Reel 2015",
+      "url": "https://vimeo.com/131703170",
+      "embedUrl": "https://player.vimeo.com/video/131703170",
+      "duration": "PT2M5S",
+      "uploadDate": "2015-06-24"
+    }
+  ],
+  "credits": {
+    "filmAndTv": [
+      {
+        "project": "Avatar Sequels",
+        "studio": "Lightstorm Entertainment",
+        "role": "Sequence Lead Artist",
+        "dates": "Jan 2019 – Aug 2025",
+        "highlights": [
+          "Led the virtual production team across key sequences: scene development, virtual cameras, performance capture, and live-action/Simulcam shoots.",
+          "Assembled foundational virtual sets (performance capture, animation, environments, lighting), rigged and animated real-time simulations (water, flight, particles/FX), supported Brainbar stage notes, mentored new artists, and partnered with dev teams on proprietary pipeline tools."
+        ]
+      },
+      {
+        "project": "Aquaman",
+        "studio": "Proof, Inc.",
+        "role": "Previs / Postvis Artist",
+        "dates": "Dec 2017 – Jan 2018",
+        "highlights": [
+          "Engineered postvis camera extensions stitching multiple live-action shots into a single continuous long-take sequence.",
+          "Integrated CG elements into live-action plates."
+        ]
+      },
+      {
+        "project": "Mary Poppins Returns",
+        "studio": "Day For Nite",
+        "role": "Postvis Nuke Artist",
+        "dates": "Apr – May 2018",
+        "highlights": [
+          "Translated hand-drawn 2D animation from After Effects compositions into Nuke composites for final vendor delivery."
+        ]
+      },
+      {
+        "project": "Anchorman 2",
+        "studio": "Mr. X Inc.",
+        "role": "Previs Artist",
+        "dates": "Feb – Mar 2013",
+        "highlights": [
+          "Developed sequence layouts, timing, and technical blueprints for complex live-action shoots."
+        ]
+      },
+      {
+        "project": "Goliath (Pilot)",
+        "studio": "Mr. X Inc.",
+        "role": "Lead Previs Artist",
+        "dates": "Nov 2015",
+        "highlights": [
+          "Translated storyboards into sequence layouts and camera choreography for the pilot's intro sequence."
+        ]
+      },
+      {
+        "project": "Anthem Launch Trailer & Skylanders Cinematic",
+        "studio": "The Third Floor (Anthem, Dec 2018) / Panda Panther (Skylanders, Mar 2013)",
+        "role": "Previs and character animation",
+        "dates": "Dec 2018 / Mar 2013",
+        "highlights": [
+          "Previs and character animation establishing pacing and visual style for the Anthem launch trailer and the Skylanders cinematic."
+        ]
+      }
+    ],
+    "commercialAndMusicVideo": [
+      {
+        "project": "OK Go (Music Video)",
+        "studio": "1stAveMachine",
+        "role": "Lead Previs Artist",
+        "dates": "2014",
+        "highlights": [
+          "Engineered complex optical illusions and delivered blueprints for physical set construction."
+        ]
+      },
+      {
+        "project": "Lowe's 360° (Cannes Lion Winner)",
+        "studio": "Big Picture Company",
+        "role": "Technical Director / VR Previs Artist",
+        "dates": "Feb – Dec 2016",
+        "highlights": [
+          "Developed previsualization and technical blueprints for immersive 360° VR experiences."
+        ]
+      },
+      {
+        "project": "Samsung (74-Device MoCo)",
+        "studio": "1stAveMachine",
+        "role": "Previs Artist",
+        "dates": "2014 – 2015",
+        "highlights": [
+          "Engineered a single two-minute motion control camera move synced across 74 devices playing a continuous 2D animated story."
+        ]
+      },
+      {
+        "project": "Coke Fuze (6-Tier Zoetrope)",
+        "studio": "1stAveMachine",
+        "role": "Previs Artist",
+        "dates": "2012 – 2013",
+        "highlights": [
+          "Orchestrated a 6-tier spinning zoetrope with multi-pass motion control timing and disc-swap specifications."
+        ]
+      },
+      {
+        "project": "Nissan (Multi-Pass MoCo)",
+        "studio": "1stAveMachine / Artjail",
+        "role": "Previs & Lead Previs Artist",
+        "dates": "2012 – 2014",
+        "highlights": [
+          "Engineered multi-pass motion control choreography blending three separate car passes into a single traveling shot."
+        ]
+      },
+      {
+        "project": "Norfolk Southern \"City of Possibilities\" (VES & ADDY Winner) & Hallmark (Clio Winner)",
+        "studio": "The Mill",
+        "role": "Previs Artist",
+        "dates": "2011 – 2012",
+        "highlights": [
+          "Character-driven animated previs and cinematic sequence layouts.",
+          "Alongside NFL \"Timeline\" (Super Bowl, dir. Peter Berg) and OnStar."
+        ]
+      },
+      {
+        "project": "Honda Civic \"Palindrome\" & Hyundai \"Mirrors\"",
+        "studio": "Electric Theatre Collective / JAMM",
+        "role": "Previs Artist",
+        "dates": "Aug 2018",
+        "highlights": [
+          "Honda Civic \"Palindrome\": engineered a reversible forward/backward lensing blueprint.",
+          "Hyundai \"Mirrors\": simulated mirror/glass material response on a transparent car traveling city streets."
+        ]
+      },
+      {
+        "project": "Starbucks, Sony PlayStation 4 (Star Wars Battlefront) & Additional Campaigns",
+        "studio": "1stAveMachine / The Mill / JAMM / Proof / Woodshop Studios",
+        "dates": "2013 – 2026",
+        "highlights": [
+          "High-speed macro motion control (Starbucks).",
+          "Action staging (PlayStation 4 Star Wars Battlefront).",
+          "Ford F-150 \"Power Hungry\".",
+          "Chipotle \"Handmade\".",
+          "Gillette infinite-mirror MoCo.",
+          "Recent JAMM Visual commercial work."
+        ]
+      }
+    ]
+  },
+  "labProjects": [
+    {
+      "id": "bgp-artgen",
+      "name": "BGP / ArtGen 3D Pipeline",
+      "status": "In Progress",
+      "summary": "Offline AI 3D asset generation and multi-stage mesh refinement pipeline. Active R&D and tool development.",
+      "tools": ["ComfyUI", "TRELLIS.2", "Topology checks"],
+      "url": "https://danbollwerk.com/lab/#bgp-artgen"
+    },
+    {
+      "id": "gis-gaea",
+      "name": "GIS & Gaea Terrain",
+      "status": "Study",
+      "summary": "Real-world 0.5m USGS LiDAR terrain ingestion and landscape studies in Gaea for Unreal staging.",
+      "tools": ["USGS LiDAR", "Gaea", "Unreal Engine"],
+      "url": "https://danbollwerk.com/lab/#gis-gaea"
+    },
+    {
+      "id": "unreal-studies",
+      "name": "Unreal Engine Studies",
+      "status": "Planned",
+      "summary": "Upcoming real-time environment staging and virtual production experiments.",
+      "tools": ["Unreal Engine"],
+      "url": "https://danbollwerk.com/lab/#unreal-studies"
+    },
+    {
+      "id": "ai-experiments",
+      "name": "AI Tools & Visual Experiments",
+      "status": "Study",
+      "summary": "Custom workflow tooling and generative visual studies. A kinetic DT Tower showcase is planned for Pass 2.",
+      "tools": ["Custom tooling"],
+      "url": "https://danbollwerk.com/lab/#ai-experiments"
+    }
+  ],
+  "shotBreakdowns": "Placeholder timecodes only. Replace rows in js/reels-data.js when real timestamps exist."
+}

@@ -1,0 +1,144 @@
+# Dan Bollwerk — verified credits
+
+Senior Sequence Lead Artist, Previsualization, Layout & Virtual Production Artist. 15+ years across feature film, virtual production, commercials, and music videos. Los Angeles / remote-friendly.
+
+Contact: dan@danbollwerk.com
+IMDb: https://www.imdb.com/name/nm5634012/
+LinkedIn: https://www.linkedin.com/in/danbollwerk/
+Vimeo: https://vimeo.com/dbollwerk
+Site: https://danbollwerk.com/
+
+Core software: Maya, MotionBuilder, Nuke, Agisoft, After Effects, Premiere, Photoshop.
+
+Tools in development / R&D: ComfyUI (3D asset generation / BGP pipeline), Gaea (GIS/LiDAR terrain), Unreal Engine, DaVinci Resolve. BGP is active R&D and tool development, not a separate product line.
+
+Leadership and technical strengths: team leadership and artist training; virtual production / Simulcam / Brainbar stage support; pipeline tool development; technical previs and motion-control blueprints.
+
+Reel timecode rows on the site are placeholders until real timestamps are supplied.
+
+## Reels
+
+- Dan Bollwerk Previs Reel 2026 — https://vimeo.com/1166152361 — player https://player.vimeo.com/video/1166152361 — Vimeo id 1166152361 — duration 2:48 — uploaded 2026-02-18
+- Previs Reel 2015 — https://vimeo.com/131703170 — player https://player.vimeo.com/video/131703170 — Vimeo id 131703170 — duration 2:05 — uploaded 2015-06-24 — description on Vimeo: "Previsualization reel 2015"
+
+## Film, TV, and cinematics
+
+### Avatar Sequels
+- Studio: Lightstorm Entertainment
+- Role: Sequence Lead Artist
+- Dates: Jan 2019 – Aug 2025
+- Led the virtual production team across key sequences: scene development, virtual cameras, performance capture, and live-action/Simulcam shoots.
+- Assembled foundational virtual sets (performance capture, animation, environments, lighting), rigged and animated real-time simulations (water, flight, particles/FX), supported Brainbar stage notes, mentored new artists, and partnered with dev teams on proprietary pipeline tools.
+
+### Aquaman
+- Studio: Proof, Inc.
+- Role: Previs / Postvis Artist
+- Dates: Dec 2017 – Jan 2018
+- Engineered postvis camera extensions stitching multiple live-action shots into a single continuous long-take sequence.
+- Integrated CG elements into live-action plates.
+
+### Mary Poppins Returns
+- Studio: Day For Nite
+- Role: Postvis Nuke Artist
+- Dates: Apr – May 2018
+- Translated hand-drawn 2D animation from After Effects compositions into Nuke composites for final vendor delivery.
+
+### Anchorman 2
+- Studio: Mr. X Inc.
+- Role: Previs Artist
+- Dates: Feb – Mar 2013
+- Developed sequence layouts, timing, and technical blueprints for complex live-action shoots.
+
+### Goliath (Pilot)
+- Studio: Mr. X Inc.
+- Role: Lead Previs Artist
+- Dates: Nov 2015
+- Translated storyboards into sequence layouts and camera choreography for the pilot's intro sequence.
+
+### Anthem Launch Trailer and Skylanders Cinematic
+- Anthem Launch Trailer: The Third Floor, Dec 2018
+- Skylanders Cinematic: Panda Panther, Mar 2013
+- Previs and character animation establishing pacing and visual style for these game cinematics.
+
+## Commercials and music videos
+
+### OK Go (Music Video)
+- Studio: 1stAveMachine
+- Role: Lead Previs Artist
+- Dates: 2014
+- Engineered complex optical illusions and delivered blueprints for physical set construction.
+
+### Lowe's 360° (Cannes Lion Winner)
+- Studio: Big Picture Company
+- Role: Technical Director / VR Previs Artist
+- Dates: Feb – Dec 2016
+- Developed previsualization and technical blueprints for immersive 360° VR experiences.
+
+### Samsung (74-Device MoCo)
+- Studio: 1stAveMachine
+- Role: Previs Artist
+- Dates: 2014 – 2015
+- Engineered a single two-minute motion control camera move synced across 74 devices playing a continuous 2D animated story.
+
+### Coke Fuze (6-Tier Zoetrope)
+- Studio: 1stAveMachine
+- Role: Previs Artist
+- Dates: 2012 – 2013
+- Orchestrated a 6-tier spinning zoetrope with multi-pass motion control timing and disc-swap specifications.
+
+### Nissan (Multi-Pass MoCo)
+- Studios: 1stAveMachine / Artjail
+- Role: Previs & Lead Previs Artist
+- Dates: 2012 – 2014
+- Engineered multi-pass motion control choreography blending three separate car passes into a single traveling shot.
+
+### Norfolk Southern "City of Possibilities" (VES & ADDY Winner) and Hallmark (Clio Winner)
+- Studio: The Mill
+- Role: Previs Artist
+- Dates: 2011 – 2012
+- Character-driven animated previs and cinematic sequence layouts.
+- Alongside NFL "Timeline" (Super Bowl, dir. Peter Berg) and OnStar.
+
+### Honda Civic "Palindrome" and Hyundai "Mirrors"
+- Studios: Electric Theatre Collective / JAMM
+- Role: Previs Artist
+- Dates: Aug 2018
+- Honda: engineered a reversible forward/backward lensing blueprint.
+- Hyundai: simulated mirror/glass material response on a transparent car traveling city streets.
+
+### Starbucks, Sony PlayStation 4 (Star Wars Battlefront), and additional campaigns
+- Studios: 1stAveMachine / The Mill / JAMM / Proof / Woodshop Studios
+- Dates: 2013 – 2026
+- High-speed macro motion control (Starbucks).
+- Action staging (PlayStation 4 Star Wars Battlefront).
+- Ford F-150 "Power Hungry".
+- Chipotle "Handmade".
+- Gillette infinite-mirror MoCo.
+- Recent JAMM Visual commercial work.
+
+## Lab
+
+Short R&D and tool-learning projects outside the main reels. https://danbollwerk.com/lab/
+
+### BGP / ArtGen 3D Pipeline
+- Status: In Progress
+- Offline AI 3D asset generation and multi-stage mesh refinement pipeline.
+- Tools: ComfyUI, TRELLIS.2, automated topology checks.
+- https://danbollwerk.com/lab/#bgp-artgen
+
+### GIS & Gaea Terrain
+- Status: Study
+- Real-world 0.5m USGS LiDAR terrain ingestion and landscape studies in Gaea for Unreal staging.
+- Tools: USGS LiDAR, Gaea, Unreal Engine.
+- https://danbollwerk.com/lab/#gis-gaea
+
+### Unreal Engine Studies
+- Status: Planned
+- Upcoming real-time environment staging and virtual production experiments.
+- https://danbollwerk.com/lab/#unreal-studies
+
+### AI Tools & Visual Experiments
+- Status: Study
+- Custom workflow tooling and generative visual studies.
+- A kinetic DT Tower showcase is planned for Pass 2.
+- https://danbollwerk.com/lab/#ai-experiments
