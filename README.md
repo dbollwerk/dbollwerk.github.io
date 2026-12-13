@@ -108,12 +108,12 @@ Edit `js/photos-data.js`. Put image files in `images/photography/`.
   alt: "What is in the frame",
   title: "Optional title",
   location: "Optional place",
-  category: "landscape" // concert, landscape, fine-art, wedding, instagram
+  category: "landscape" // concert, landscape, fine-art, portraits, wedding, instagram
   // category: ["landscape", "fine-art"]  also works
 }
 ```
 
-The wall is a shortest-column masonry. Wide screens use four columns with uneven widths, tablets two, and a narrow phone one. Gaps are 8px. Photos keep their real aspect ratio. The order is shuffled on each load. Shuffle builds a new order and a new set of column widths. The sidebar filters to All, Concert, Landscape, Fine Art, Wedding, or Instagram, and writes that choice into the URL hash. The fullscreen viewer (previous, next, Escape) steps through the photos currently on screen.
+The wall is a shortest-column masonry. Wide screens use four columns with uneven widths, tablets two, and a narrow phone one. Gaps are 8px. Photos keep their real aspect ratio. The order is shuffled on each load. Shuffle builds a new order and a new set of column widths. The sidebar filters to All, Concert, Landscape, Fine Art, Portraits, Wedding, or Instagram, and writes that choice into the URL hash. The fullscreen viewer (previous, next, Escape) steps through the photos currently on screen.
 
 Leave `photos` empty until a picture is ready. The public page then keeps the sidebar, the short note, and `@d_bollwerk`. On localhost, or `?preview=1`, an empty list shows about twenty sample tiles across the five categories so the masonry, filter, shuffle, and viewer can be checked.
 

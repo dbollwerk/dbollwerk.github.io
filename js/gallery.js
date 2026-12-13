@@ -13,10 +13,11 @@
     { id: "concert", label: "Concert", hash: "concert" },
     { id: "landscape", label: "Landscape", hash: "landscape" },
     { id: "fine-art", label: "Fine Art", hash: "fine-art" },
+    { id: "portraits", label: "Portraits", hash: "portraits" },
     { id: "wedding", label: "Wedding", hash: "wedding" },
     { id: "instagram", label: "Instagram", hash: "instagram" }
   ];
-  var KNOWN = { concert: 1, landscape: 1, "fine-art": 1, wedding: 1, instagram: 1 };
+  var KNOWN = { concert: 1, landscape: 1, "fine-art": 1, portraits: 1, portrait: 1, wedding: 1, instagram: 1 };
 
   var isPreview = ["localhost", "127.0.0.1", ""].includes(location.hostname) || new URLSearchParams(location.search).get("preview") === "1";
 
@@ -108,6 +109,7 @@
   function normalizeCat(value) {
     var key = String(value || "").trim().toLowerCase();
     if (key === "fine art" || key === "fineart") key = "fine-art";
+    if (key === "portrait") key = "portraits";
     return KNOWN[key] ? key : "";
   }
 
@@ -140,21 +142,25 @@
       ["concert", "3:2", 3, 2],
       ["landscape", "21:9", 21, 9],
       ["fine-art", "4:5", 4, 5],
+      ["portraits", "3:4", 3, 4],
       ["wedding", "2:3", 2, 3],
       ["instagram", "1:1", 1, 1],
       ["concert", "16:9", 16, 9],
       ["landscape", "3:4", 3, 4],
       ["fine-art", "2:3", 2, 3],
+      ["portraits", "4:5", 4, 5],
       ["wedding", "3:2", 3, 2],
       ["instagram", "4:5", 4, 5],
       ["concert", "2:3", 2, 3],
       ["landscape", "16:9", 16, 9],
       ["fine-art", "1:1", 1, 1],
+      ["portraits", "2:3", 2, 3],
       ["wedding", "4:5", 4, 5],
       ["instagram", "3:4", 3, 4],
       ["concert", "4:5", 4, 5],
       ["landscape", "3:2", 3, 2],
       ["fine-art", "3:2", 3, 2],
+      ["portraits", "1:1", 1, 1],
       ["wedding", "16:9", 16, 9],
       ["instagram", "2:3", 2, 3]
     ];

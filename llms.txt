@@ -27,7 +27,7 @@ Avatar Sequels, Aquaman, Mary Poppins Returns, Anchorman 2, Goliath Pilot, OK Go
 - [Film](https://danbollwerk.com/film/): film, TV, and cinematic credits
 - [Commercial](https://danbollwerk.com/commercial/): commercials and music videos
 - [Lab](https://danbollwerk.com/lab/): R&D projects
-- [Photography](https://danbollwerk.com/photography/): concerts, landscape, fine art, and weddings
+- [Photography](https://danbollwerk.com/photography/): concerts, landscape, portraits, fine art, and weddings
 - [Full archive](https://danbollwerk.com/llms-full.txt): verified credits and lab notes
 - [Profile JSON](https://danbollwerk.com/profile.json): structured profile
 

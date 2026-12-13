@@ -3,7 +3,7 @@
  * Add each finished photograph here, and put the file in images/photography/.
  * width and height are the pixel size of the file. The wall keeps that
  * aspect ratio. category is one slug, or a list of them:
- * concert, landscape, fine-art, wedding, instagram.
+ * concert, landscape, fine-art, portraits, wedding, instagram.
  *
  *   {
  *     src: "/images/photography/ridge.jpg",
