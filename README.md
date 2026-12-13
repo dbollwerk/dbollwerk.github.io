@@ -62,7 +62,14 @@ To add a still, put the file in `img/` and replace the slot text with:
 
 ## Lab
 
-Edit the articles in `lab/index.html`. Keep the status as one of: `In Progress`, `Study`, `Planned` (classes `status-progress`, `status-study`, `status-planned`). Tool tags are the list under the description. The last line of each card is a slot for a future still, video, or write-up.
+Edit the list button and the matching article in `lab/index.html`. Each project has a hash so it can be linked directly:
+
+- `#bgp-artgen`
+- `#gis-gaea`
+- `#unreal-studies`
+- `#ai-experiments`
+
+Keep the status as one of: `In Progress`, `Study`, `Planned` (classes `status-progress`, `status-study`, `status-planned`). The list kicker is the short tool line. The detail article holds the summary, the 16:9 frame, scope notes, and tool tags. `js/lab.js` only switches the visible project. Replace the frame text with a still, video, or embed when you have one.
 
 ## Local preview
 

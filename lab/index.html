@@ -35,52 +35,111 @@
       <p class="lede">Short R&amp;D and tool-learning projects outside the main reels.</p>
     </header>
 
-    <section class="lab-grid" aria-label="Projects">
-      <article class="lab-card">
-        <p class="status status-progress">In Progress</p>
-        <h2>BGP / ArtGen 3D Pipeline</h2>
-        <p class="card-copy">Offline AI 3D asset generation and multi-stage mesh refinement pipeline.</p>
-        <ul class="tags" aria-label="Tools">
-          <li>ComfyUI</li>
-          <li>TRELLIS.2</li>
-          <li>Topology checks</li>
-        </ul>
-        <p class="media-reserve">Still, video, or write-up — add when ready</p>
-      </article>
+    <div class="lab-split" data-lab>
+      <div class="lab-index" role="tablist" aria-label="Lab projects" aria-orientation="vertical">
+        <button class="lab-pick" type="button" role="tab" id="tab-bgp-artgen" aria-controls="bgp-artgen" aria-selected="true" tabindex="0" data-lab-id="bgp-artgen">
+          <span class="lab-pick-top">
+            <span class="lab-num">01</span>
+            <span class="status status-progress">In Progress</span>
+          </span>
+          <span class="lab-pick-title">BGP / ArtGen 3D Pipeline</span>
+          <span class="lab-kicker">ComfyUI · TRELLIS.2</span>
+        </button>
+        <button class="lab-pick" type="button" role="tab" id="tab-gis-gaea" aria-controls="gis-gaea" aria-selected="false" tabindex="-1" data-lab-id="gis-gaea">
+          <span class="lab-pick-top">
+            <span class="lab-num">02</span>
+            <span class="status status-study">Study</span>
+          </span>
+          <span class="lab-pick-title">GIS &amp; Gaea Terrain</span>
+          <span class="lab-kicker">USGS LiDAR · Gaea</span>
+        </button>
+        <button class="lab-pick" type="button" role="tab" id="tab-unreal-studies" aria-controls="unreal-studies" aria-selected="false" tabindex="-1" data-lab-id="unreal-studies">
+          <span class="lab-pick-top">
+            <span class="lab-num">03</span>
+            <span class="status status-planned">Planned</span>
+          </span>
+          <span class="lab-pick-title">Unreal Engine Studies</span>
+          <span class="lab-kicker">Unreal Engine</span>
+        </button>
+        <button class="lab-pick" type="button" role="tab" id="tab-ai-experiments" aria-controls="ai-experiments" aria-selected="false" tabindex="-1" data-lab-id="ai-experiments">
+          <span class="lab-pick-top">
+            <span class="lab-num">04</span>
+            <span class="status status-study">Study</span>
+          </span>
+          <span class="lab-pick-title">AI Tools &amp; Visual Experiments</span>
+          <span class="lab-kicker">Custom tooling</span>
+        </button>
+      </div>
 
-      <article class="lab-card">
-        <p class="status status-study">Study</p>
-        <h2>GIS &amp; Gaea Terrain</h2>
-        <p class="card-copy">Real-world 0.5m USGS LiDAR terrain ingestion and landscape studies in Gaea for Unreal staging.</p>
-        <ul class="tags" aria-label="Tools">
-          <li>USGS LiDAR</li>
-          <li>Gaea</li>
-          <li>Unreal Engine</li>
-        </ul>
-        <p class="media-reserve">Still, video, or write-up — add when ready</p>
-      </article>
+      <div class="lab-detail" aria-live="polite">
+        <article class="lab-panel" id="bgp-artgen" role="tabpanel" aria-labelledby="tab-bgp-artgen" data-lab-panel="bgp-artgen">
+          <p class="status status-progress">In Progress</p>
+          <h2>BGP / ArtGen 3D Pipeline</h2>
+          <p class="card-copy">Offline AI 3D asset generation and multi-stage mesh refinement pipeline.</p>
+          <div class="media-slot lab-frame"><span>Still, video, or embed — add when ready</span></div>
+          <h3 class="kicker">Scope</h3>
+          <ul class="scope">
+            <li>Offline AI 3D asset generation.</li>
+            <li>Multi-stage mesh refinement.</li>
+            <li>Automated topology checks.</li>
+          </ul>
+          <ul class="tags" aria-label="Tools">
+            <li>ComfyUI</li>
+            <li>TRELLIS.2</li>
+            <li>Topology checks</li>
+          </ul>
+        </article>
 
-      <article class="lab-card">
-        <p class="status status-planned">Planned</p>
-        <h2>Unreal Engine Studies</h2>
-        <p class="card-copy">Upcoming real-time environment staging and virtual production experiments.</p>
-        <ul class="tags" aria-label="Tools">
-          <li>Unreal Engine</li>
-        </ul>
-        <p class="media-reserve">Still, video, or write-up — add when ready</p>
-      </article>
+        <article class="lab-panel" id="gis-gaea" role="tabpanel" aria-labelledby="tab-gis-gaea" data-lab-panel="gis-gaea" hidden>
+          <p class="status status-study">Study</p>
+          <h2>GIS &amp; Gaea Terrain</h2>
+          <p class="card-copy">Real-world 0.5m USGS LiDAR terrain ingestion and landscape studies in Gaea for Unreal staging.</p>
+          <div class="media-slot lab-frame"><span>Still, video, or embed — add when ready</span></div>
+          <h3 class="kicker">Scope</h3>
+          <ul class="scope">
+            <li>Real-world 0.5m USGS LiDAR terrain ingestion.</li>
+            <li>Landscape studies in Gaea.</li>
+            <li>Prepared for Unreal staging.</li>
+          </ul>
+          <ul class="tags" aria-label="Tools">
+            <li>USGS LiDAR</li>
+            <li>Gaea</li>
+            <li>Unreal Engine</li>
+          </ul>
+        </article>
 
-      <article class="lab-card">
-        <p class="status status-study">Study</p>
-        <h2>AI Tools &amp; Visual Experiments</h2>
-        <p class="card-copy">Custom workflow tooling and generative visual studies.</p>
-        <p class="card-note">Kinetic DT architecture showcase — planned for Pass 2.</p>
-        <ul class="tags" aria-label="Tools">
-          <li>Custom tooling</li>
-        </ul>
-        <p class="media-reserve">Still, video, or write-up — add when ready</p>
-      </article>
-    </section>
+        <article class="lab-panel" id="unreal-studies" role="tabpanel" aria-labelledby="tab-unreal-studies" data-lab-panel="unreal-studies" hidden>
+          <p class="status status-planned">Planned</p>
+          <h2>Unreal Engine Studies</h2>
+          <p class="card-copy">Upcoming real-time environment staging and virtual production experiments.</p>
+          <div class="media-slot lab-frame"><span>Still, video, or embed — add when ready</span></div>
+          <h3 class="kicker">Scope</h3>
+          <ul class="scope">
+            <li>Real-time environment staging.</li>
+            <li>Virtual production experiments.</li>
+          </ul>
+          <ul class="tags" aria-label="Tools">
+            <li>Unreal Engine</li>
+          </ul>
+        </article>
+
+        <article class="lab-panel" id="ai-experiments" role="tabpanel" aria-labelledby="tab-ai-experiments" data-lab-panel="ai-experiments" hidden>
+          <p class="status status-study">Study</p>
+          <h2>AI Tools &amp; Visual Experiments</h2>
+          <p class="card-copy">Custom workflow tooling and generative visual studies.</p>
+          <div class="media-slot lab-frame"><span>Still, video, or embed — add when ready</span></div>
+          <h3 class="kicker">Scope</h3>
+          <ul class="scope">
+            <li>Custom workflow tooling.</li>
+            <li>Generative visual studies.</li>
+            <li>Kinetic DT Tower showcase, planned for Pass 2.</li>
+          </ul>
+          <ul class="tags" aria-label="Tools">
+            <li>Custom tooling</li>
+          </ul>
+        </article>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -91,5 +150,7 @@
       <li><a href="https://vimeo.com/dbollwerk" target="_blank" rel="noopener noreferrer">Vimeo</a></li>
     </ul>
   </footer>
+
+  <script src="/js/lab.js"></script>
 </body>
 </html>

@@ -48,25 +48,25 @@
     };
   }
 
-  /* Current previs / film reel. Home and /film/ share this list. */
-  var previsShots = [
-    placeholderShot(1, 0, 14),
-    placeholderShot(2, 14, 28),
-    placeholderShot(3, 28, 45),
-    placeholderShot(4, 45, 62),
-    placeholderShot(5, 62, 80),
-    placeholderShot(6, 80, 98)
-  ];
+  /* Even 15-second placeholder blocks so play, pause, and scrub can be tried
+     before a real lineup exists. Ranges are exclusive at the end:
+       0:00–0:15, 0:15–0:30, 0:30–0:45, 0:45–1:00,
+       1:00–1:15, 1:15–1:30, 1:30–1:45, 1:45–2:00.
+     Replace a whole array with real shots. Do not invent titles. */
+  function placeholderGrid(stepSeconds, count) {
+    var shots = [];
+    var i;
+    for (i = 0; i < count; i++) {
+      shots.push(placeholderShot(i + 1, i * stepSeconds, (i + 1) * stepSeconds));
+    }
+    return shots;
+  }
 
-  /* 2015 commercial archive. Independent of the previs list above. */
-  var commercialShots = [
-    placeholderShot(1, 0, 11),
-    placeholderShot(2, 11, 23),
-    placeholderShot(3, 23, 37),
-    placeholderShot(4, 37, 52),
-    placeholderShot(5, 52, 70),
-    placeholderShot(6, 70, 90)
-  ];
+  /* Current previs / film reel. Home and /film/ share this list. */
+  var previsShots = placeholderGrid(15, 8);
+
+  /* 2015 commercial archive. Separate copy of the same placeholder grid. */
+  var commercialShots = placeholderGrid(15, 8);
 
   window.REELS = {
     featured: {

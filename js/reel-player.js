@@ -35,6 +35,8 @@
   var player = null;
   var playerReady = false;
   var pendingSeek = null;
+  var transportName = "Ready";
+  var hasPlayed = false;
 
   if (!data) {
     writeEmptySheet("No reel configured for \"" + key + "\". Add it in js/reels-data.js.");
@@ -78,26 +80,34 @@
   }
 
   function bindPlayer(next) {
+    next.on("play", function (event) {
+      hasPlayed = true;
+      var seconds = secondsOf(event);
+      applyReadout(seconds, findShot(seconds), "Playing");
+    });
+
     next.on("timeupdate", function (event) {
+      hasPlayed = true;
       var seconds = secondsOf(event);
       applyReadout(seconds, findShot(seconds), "Playing");
     });
 
     next.on("pause", function (event) {
       var seconds = secondsOf(event);
-      applyReadout(seconds, findShot(seconds), "Paused");
+      applyReadout(seconds, findShot(seconds), hasPlayed ? "Paused" : "Ready");
     });
 
     next.on("seeked", function (event) {
       var seconds = secondsOf(event);
       if (typeof next.getPaused !== "function") {
-        applyReadout(seconds, findShot(seconds), "Paused");
+        applyReadout(seconds, findShot(seconds), parkedState());
         return;
       }
       next.getPaused().then(function (paused) {
-        applyReadout(seconds, findShot(seconds), paused ? "Paused" : "Playing");
+        if (!paused) hasPlayed = true;
+        applyReadout(seconds, findShot(seconds), paused ? parkedState() : "Playing");
       }).catch(function () {
-        applyReadout(seconds, findShot(seconds), "Paused");
+        applyReadout(seconds, findShot(seconds), parkedState());
       });
     });
 
@@ -118,7 +128,8 @@
         return;
       }
       return next.getPaused().then(function (paused) {
-        applyReadout(seconds, findShot(seconds), paused ? "Paused" : "Playing");
+        if (!paused) hasPlayed = true;
+        applyReadout(seconds, findShot(seconds), paused ? parkedState() : "Playing");
       });
     }).catch(function () {
       playerReady = true;
@@ -194,10 +205,14 @@
     return wrap;
   }
 
+  function parkedState() {
+    return hasPlayed ? "Paused" : "Ready";
+  }
+
   function seekTo(index) {
     var shot = shots[index];
     if (!shot) return;
-    applyReadout(shot.startSeconds, index, playerReady ? "Seeking" : "Ready");
+    applyReadout(shot.startSeconds, index, transportName === "Playing" ? "Playing" : parkedState());
     if (!player || !playerReady || typeof player.setCurrentTime !== "function") {
       pendingSeek = shot.startSeconds;
       return;
@@ -208,8 +223,16 @@
   }
 
   function applyReadout(seconds, index, transport) {
+    var name = transport || "Ready";
+    transportName = name;
     if (timecodeEl) timecodeEl.textContent = formatTimecode(seconds);
-    if (transportEl) transportEl.textContent = transport || "";
+    if (transportEl) transportEl.textContent = name;
+    if (tc) {
+      tc.classList.toggle("is-playing", name === "Playing");
+      tc.classList.toggle("is-paused", name === "Paused");
+      tc.classList.toggle("is-ready", name === "Ready");
+    }
+    root.setAttribute("data-transport", name);
     if (index === activeIndex) return;
     activeIndex = index;
     highlight(index);

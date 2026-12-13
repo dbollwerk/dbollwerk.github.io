@@ -48,10 +48,13 @@
             <span class="switch" aria-hidden="true"><span class="switch-thumb"></span></span>
             <span class="live-toggle-label">Live Breakdown: <span data-live-state>ON</span></span>
           </button>
-          <p class="live-tc" id="live-tc" data-live-tc>
-            <span class="tc-key">TC</span>
-            <span data-timecode>00:00</span>
-            <span class="tc-state" data-play-state>Ready</span>
+          <p class="live-tc is-ready" id="live-tc" data-live-tc>
+            <span class="play-pip" data-play-pip aria-hidden="true"></span>
+            <span class="live-state-line">
+              <span data-play-state>Ready</span>
+              <span class="tc-sep" aria-hidden="true">&middot;</span>
+              <span data-timecode>00:00</span>
+            </span>
           </p>
         </div>
         <div class="live-panel" id="live-readout" data-live-panel>
