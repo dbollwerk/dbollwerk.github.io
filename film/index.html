@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Film work by Dan Bollwerk, previsualization artist in Los Angeles. A new Film reel cut is in progress.">
+  <meta name="author" content="Dan Bollwerk">
+  <meta name="theme-color" content="#080808">
+  <title>Film — Dan Bollwerk</title>
+  <link rel="canonical" href="https://danbollwerk.com/film/">
+  <link rel="alternate" type="application/json" href="/profile.json" title="Dan Bollwerk profile">
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM overview">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://danbollwerk.com/#dan-bollwerk",
+        "name": "Dan Bollwerk",
+        "url": "https://danbollwerk.com",
+        "jobTitle": "Previsualization, Layout & Virtual Production Artist",
+        "email": "dan@danbollwerk.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Los Angeles"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/danbollwerk/",
+          "https://www.imdb.com/name/nm5634012/",
+          "https://vimeo.com/dbollwerk"
+        ],
+        "knowsAbout": [
+          "Maya",
+          "MotionBuilder",
+          "Nuke",
+          "Previsualization",
+          "Virtual Production",
+          "Motion Control",
+          "ComfyUI",
+          "Gaea",
+          "Unreal Engine"
+        ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Dan Bollwerk Previs Reel 2026",
+        "description": "Film page player. A new Film reel cut is in progress; this is the current previs reel.",
+        "thumbnailUrl": "https://i.vimeocdn.com/video/2129520196-3d5f625cd1b9f5f8cfa74b84e5107ce88370738ed5d0032768a099b7ed826640-d_295x166?region=us",
+        "uploadDate": "2026-02-18T17:25:34Z",
+        "duration": "PT2M48S",
+        "embedUrl": "https://player.vimeo.com/video/1166152361",
+        "url": "https://vimeo.com/1166152361",
+        "publisher": { "@id": "https://danbollwerk.com/#dan-bollwerk" }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <nav class="site-nav" aria-label="Primary">
+    <a class="nav-name" href="/">Dan Bollwerk</a>
+    <ul class="nav-links">
+      <li><a href="/">Reel</a></li>
+      <li><a href="/film/" aria-current="page">Film</a></li>
+      <li><a href="/commercial/">Commercial</a></li>
+      <li><a href="/lab/">Lab</a></li>
+      <li><a href="mailto:dan@danbollwerk.com">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="page" id="content">
+    <header class="page-header">
+      <p class="kicker">Previsualization</p>
+      <h1>Film</h1>
+      <p class="lede" data-reel-note>A new Film reel cut is in progress. This player shows the current previs reel.</p>
+    </header>
+
+    <section class="reel-stage" data-reel="film" aria-label="Film reel">
+      <div class="player-shell">
+        <div class="player-title">
+          <p class="reel-kicker" data-reel-kicker>Film Reel</p>
+        </div>
+        <div class="reel-media">
+          <iframe
+            src="https://player.vimeo.com/video/1166152361?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;color=b89a6e&amp;dnt=1"
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            title="Dan Bollwerk — Film reel">
+          </iframe>
+        </div>
+        <div class="live-bar">
+          <button type="button" class="live-toggle" data-live-toggle aria-pressed="true" aria-controls="live-tc live-readout">
+            <span class="switch" aria-hidden="true"><span class="switch-thumb"></span></span>
+            <span class="live-toggle-label">Live Breakdown: <span data-live-state>ON</span></span>
+          </button>
+          <p class="live-tc is-ready" id="live-tc" data-live-tc>
+            <span class="play-pip" data-play-pip aria-hidden="true"></span>
+            <span class="live-state-line">
+              <span data-play-state>Ready</span>
+              <span class="tc-sep" aria-hidden="true">&middot;</span>
+              <span data-timecode>00:00</span>
+            </span>
+          </p>
+        </div>
+        <div class="live-panel" id="live-readout" data-live-panel>
+          <div data-live-shot>
+            <p class="shot-kicker" data-shot-kicker>Shot</p>
+            <p class="live-label" data-shot-label>—</p>
+            <p class="live-range" data-shot-range>—</p>
+            <dl class="live-meta">
+              <div>
+                <dt>Role</dt>
+                <dd data-shot-role>—</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd data-shot-tools>—</dd>
+              </div>
+            </dl>
+          </div>
+          <p class="live-empty" data-live-empty hidden>No breakdown covers this timecode.</p>
+        </div>
+      </div>
+
+      <details class="sheet" open>
+        <summary>
+          <span class="summary-title">Full Breakdown Sheet</span>
+          <span class="sheet-count" data-shot-count></span>
+          <span class="sheet-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="shot-head" aria-hidden="true">
+          <span>Timecode</span>
+          <span>Shot</span>
+          <span>Role</span>
+          <span>Tools</span>
+        </div>
+        <ul class="shot-list" data-shot-list></ul>
+        <noscript>
+          <p class="sheet-empty">Turn on JavaScript to load the shot sheet and seek the reel.</p>
+        </noscript>
+      </details>
+    </section>
+
+    <section class="shelf" aria-labelledby="film-work-heading">
+      <div class="shelf-head">
+        <h2 id="film-work-heading">Film, TV &amp; Cinematics</h2>
+        <p class="lede">Verified credits. Shot timecodes in the breakdown above stay placeholders until real timestamps are in.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card credit-card">
+          <div class="work-card-body">
+            <p class="kicker">Lightstorm Entertainment</p>
+            <h3>Avatar Sequels</h3>
+            <dl class="credits">
+              <dt>Role</dt>
+              <dd>Sequence Lead Artist</dd>
+              <dt>Dates</dt>
+              <dd>Jan 2019 – Aug 2025</dd>
+            </dl>
+            <ul class="scope">
+              <li>Led the virtual production team across key sequences: scene development, virtual cameras, performance capture, and live-action/Simulcam shoots.</li>
+              <li>Assembled foundational virtual sets (performance capture, animation, environments, lighting), rigged and animated real-time simulations (water, flight, particles/FX), supported Brainbar stage notes, mentored new artists, and partnered with dev teams on proprietary pipeline tools.</li>
+            </ul>
+            <p class="media-reserve">Still / clip — add when ready</p>
+          </div>
+        </article>
+        <article class="work-card credit-card">
+          <div class="work-card-body">
+            <p class="kicker">Proof, Inc.</p>
+            <h3>Aquaman</h3>
+            <dl class="credits">
+              <dt>Role</dt>
+              <dd>Previs / Postvis Artist</dd>
+              <dt>Dates</dt>
+              <dd>Dec 2017 – Jan 2018</dd>
+            </dl>
+            <ul class="scope">
+              <li>Engineered postvis camera extensions stitching multiple live-action shots into a single continuous long-take sequence.</li>
+              <li>Integrated CG elements into live-action plates.</li>
+            </ul>
+            <p class="media-reserve">Still / clip — add when ready</p>
+          </div>
+        </article>
+        <article class="work-card credit-card">
+          <div class="work-card-body">
+            <p class="kicker">Day For Nite</p>
+            <h3>Mary Poppins Returns</h3>
+            <dl class="credits">
+              <dt>Role</dt>
+              <dd>Postvis Nuke Artist</dd>
+              <dt>Dates</dt>
+              <dd>Apr – May 2018</dd>
+            </dl>
+            <ul class="scope">
+              <li>Translated hand-drawn 2D animation from After Effects compositions into Nuke composites for final vendor delivery.</li>
+            </ul>
+            <p class="media-reserve">Still / clip — add when ready</p>
+          </div>
+        </article>
+        <article class="work-card credit-card">
+          <div class="work-card-body">
+            <p class="kicker">Mr. X Inc.</p>
+            <h3>Anchorman 2</h3>
+            <dl class="credits">
+              <dt>Role</dt>
+              <dd>Previs Artist</dd>
+              <dt>Dates</dt>
+              <dd>Feb – Mar 2013</dd>
+            </dl>
+            <ul class="scope">
+              <li>Developed sequence layouts, timing, and technical blueprints for complex live-action shoots.</li>
+            </ul>
+            <p class="media-reserve">Still / clip — add when ready</p>
+          </div>
+        </article>
+        <article class="work-card credit-card">
+          <div class="work-card-body">
+            <p class="kicker">Mr. X Inc.</p>
+            <h3>Goliath (Pilot)</h3>
+            <dl class="credits">
+              <dt>Role</dt>
+              <dd>Lead Previs Artist</dd>
+              <dt>Dates</dt>
+              <dd>Nov 2015</dd>
+            </dl>
+            <ul class="scope">
+              <li>Translated storyboards into sequence layouts and camera choreography for the pilot's intro sequence.</li>
+            </ul>
+            <p class="media-reserve">Still / clip — add when ready</p>
+          </div>
+        </article>
+        <article class="work-card credit-card">
+          <div class="work-card-body">
+            <p class="kicker">The Third Floor / Panda Panther</p>
+            <h3>Anthem Launch Trailer &amp; Skylanders Cinematic</h3>
+            <dl class="credits">
+              <dt>Role</dt>
+              <dd>Previs and character animation</dd>
+              <dt>Dates</dt>
+              <dd>Dec 2018 / Mar 2013</dd>
+            </dl>
+            <ul class="scope">
+              <li>Anthem Launch Trailer — The Third Floor, Dec 2018.</li>
+              <li>Skylanders Cinematic — Panda Panther, Mar 2013.</li>
+              <li>Previs and character animation establishing pacing and visual style for these game cinematics.</li>
+            </ul>
+            <p class="media-reserve">Still / clip — add when ready</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-copy">&copy; 2026 Dan Bollwerk</p>
+    <ul class="footer-links">
+      <li><a href="mailto:dan@danbollwerk.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/danbollwerk/" target="_blank" rel="me noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://www.imdb.com/name/nm5634012/" target="_blank" rel="me noopener noreferrer">IMDb</a></li>
+      <li><a href="https://vimeo.com/dbollwerk" target="_blank" rel="me noopener noreferrer">Vimeo</a></li>
+    </ul>
+  </footer>
+
+  <script src="/js/reels-data.js"></script>
+  <script src="/js/reel-player.js"></script>
+  <script src="https://player.vimeo.com/api/player.js" async onload="window.initReelPlayer && window.initReelPlayer()"></script>
+</body>
+</html>

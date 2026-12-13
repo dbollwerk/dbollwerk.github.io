@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab — short R&amp;D and tool-learning projects by Dan Bollwerk, outside the main reels.">
+  <meta name="author" content="Dan Bollwerk">
+  <meta name="theme-color" content="#080808">
+  <title>Lab — Dan Bollwerk</title>
+  <link rel="canonical" href="https://danbollwerk.com/lab/">
+  <link rel="alternate" type="application/json" href="/profile.json" title="Dan Bollwerk profile">
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM overview">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://danbollwerk.com/#dan-bollwerk",
+        "name": "Dan Bollwerk",
+        "url": "https://danbollwerk.com",
+        "jobTitle": "Previsualization, Layout & Virtual Production Artist",
+        "email": "dan@danbollwerk.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Los Angeles"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/danbollwerk/",
+          "https://www.imdb.com/name/nm5634012/",
+          "https://vimeo.com/dbollwerk"
+        ],
+        "knowsAbout": [
+          "Maya",
+          "MotionBuilder",
+          "Nuke",
+          "Previsualization",
+          "Virtual Production",
+          "Motion Control",
+          "ComfyUI",
+          "Gaea",
+          "Unreal Engine"
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <nav class="site-nav" aria-label="Primary">
+    <a class="nav-name" href="/">Dan Bollwerk</a>
+    <ul class="nav-links">
+      <li><a href="/">Reel</a></li>
+      <li><a href="/film/">Film</a></li>
+      <li><a href="/commercial/">Commercial</a></li>
+      <li><a href="/lab/" aria-current="page">Lab</a></li>
+      <li><a href="mailto:dan@danbollwerk.com">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="page" id="content">
+    <header class="page-header">
+      <p class="kicker">R&amp;D</p>
+      <h1>Lab</h1>
+      <p class="lede">Short R&amp;D and tool-learning projects outside the main reels.</p>
+    </header>
+
+    <div class="lab-split" data-lab>
+      <div class="lab-index" role="tablist" aria-label="Lab projects" aria-orientation="vertical">
+        <button class="lab-pick" type="button" role="tab" id="tab-bgp-artgen" aria-controls="bgp-artgen" aria-selected="true" tabindex="0" data-lab-id="bgp-artgen">
+          <span class="lab-pick-top">
+            <span class="lab-num">01</span>
+            <span class="status status-progress">In Progress</span>
+          </span>
+          <span class="lab-pick-title">BGP / ArtGen 3D Pipeline</span>
+          <span class="lab-kicker">ComfyUI · TRELLIS.2</span>
+        </button>
+        <button class="lab-pick" type="button" role="tab" id="tab-gis-gaea" aria-controls="gis-gaea" aria-selected="false" tabindex="-1" data-lab-id="gis-gaea">
+          <span class="lab-pick-top">
+            <span class="lab-num">02</span>
+            <span class="status status-study">Study</span>
+          </span>
+          <span class="lab-pick-title">GIS &amp; Gaea Terrain</span>
+          <span class="lab-kicker">USGS LiDAR · Gaea</span>
+        </button>
+        <button class="lab-pick" type="button" role="tab" id="tab-unreal-studies" aria-controls="unreal-studies" aria-selected="false" tabindex="-1" data-lab-id="unreal-studies">
+          <span class="lab-pick-top">
+            <span class="lab-num">03</span>
+            <span class="status status-planned">Planned</span>
+          </span>
+          <span class="lab-pick-title">Unreal Engine Studies</span>
+          <span class="lab-kicker">Unreal Engine</span>
+        </button>
+        <button class="lab-pick" type="button" role="tab" id="tab-ai-experiments" aria-controls="ai-experiments" aria-selected="false" tabindex="-1" data-lab-id="ai-experiments">
+          <span class="lab-pick-top">
+            <span class="lab-num">04</span>
+            <span class="status status-study">Study</span>
+          </span>
+          <span class="lab-pick-title">AI Tools &amp; Visual Experiments</span>
+          <span class="lab-kicker">Custom tooling</span>
+        </button>
+      </div>
+
+      <div class="lab-detail" aria-live="polite">
+        <article class="lab-panel" id="bgp-artgen" role="tabpanel" aria-labelledby="tab-bgp-artgen" data-lab-panel="bgp-artgen">
+          <p class="status status-progress">In Progress</p>
+          <h2>BGP / ArtGen 3D Pipeline</h2>
+          <p class="card-copy">Offline AI 3D asset generation and multi-stage mesh refinement pipeline.</p>
+          <div class="media-slot lab-frame"><span>Still, video, or embed — add when ready</span></div>
+          <h3 class="kicker">Scope</h3>
+          <ul class="scope">
+            <li>Offline AI 3D asset generation.</li>
+            <li>Multi-stage mesh refinement.</li>
+            <li>Automated topology checks.</li>
+          </ul>
+          <ul class="tags" aria-label="Tools">
+            <li>ComfyUI</li>
+            <li>TRELLIS.2</li>
+            <li>Topology checks</li>
+          </ul>
+        </article>
+
+        <article class="lab-panel" id="gis-gaea" role="tabpanel" aria-labelledby="tab-gis-gaea" data-lab-panel="gis-gaea" hidden>
+          <p class="status status-study">Study</p>
+          <h2>GIS &amp; Gaea Terrain</h2>
+          <p class="card-copy">Real-world 0.5m USGS LiDAR terrain ingestion and landscape studies in Gaea for Unreal staging.</p>
+          <div class="media-slot lab-frame"><span>Still, video, or embed — add when ready</span></div>
+          <h3 class="kicker">Scope</h3>
+          <ul class="scope">
+            <li>Real-world 0.5m USGS LiDAR terrain ingestion.</li>
+            <li>Landscape studies in Gaea.</li>
+            <li>Prepared for Unreal staging.</li>
+          </ul>
+          <ul class="tags" aria-label="Tools">
+            <li>USGS LiDAR</li>
+            <li>Gaea</li>
+            <li>Unreal Engine</li>
+          </ul>
+        </article>
+
+        <article class="lab-panel" id="unreal-studies" role="tabpanel" aria-labelledby="tab-unreal-studies" data-lab-panel="unreal-studies" hidden>
+          <p class="status status-planned">Planned</p>
+          <h2>Unreal Engine Studies</h2>
+          <p class="card-copy">Upcoming real-time environment staging and virtual production experiments.</p>
+          <div class="media-slot lab-frame"><span>Still, video, or embed — add when ready</span></div>
+          <h3 class="kicker">Scope</h3>
+          <ul class="scope">
+            <li>Real-time environment staging.</li>
+            <li>Virtual production experiments.</li>
+          </ul>
+          <ul class="tags" aria-label="Tools">
+            <li>Unreal Engine</li>
+          </ul>
+        </article>
+
+        <article class="lab-panel" id="ai-experiments" role="tabpanel" aria-labelledby="tab-ai-experiments" data-lab-panel="ai-experiments" hidden>
+          <p class="status status-study">Study</p>
+          <h2>AI Tools &amp; Visual Experiments</h2>
+          <p class="card-copy">Custom workflow tooling and generative visual studies.</p>
+          <div class="media-slot lab-frame"><span>Still, video, or embed — add when ready</span></div>
+          <h3 class="kicker">Scope</h3>
+          <ul class="scope">
+            <li>Custom workflow tooling.</li>
+            <li>Generative visual studies.</li>
+            <li>Kinetic DT Tower showcase, planned for Pass 2.</li>
+          </ul>
+          <ul class="tags" aria-label="Tools">
+            <li>Custom tooling</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-copy">&copy; 2026 Dan Bollwerk</p>
+    <ul class="footer-links">
+      <li><a href="mailto:dan@danbollwerk.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/danbollwerk/" target="_blank" rel="me noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://www.imdb.com/name/nm5634012/" target="_blank" rel="me noopener noreferrer">IMDb</a></li>
+      <li><a href="https://vimeo.com/dbollwerk" target="_blank" rel="me noopener noreferrer">Vimeo</a></li>
+    </ul>
+  </footer>
+
+  <script src="/js/lab.js"></script>
+</body>
+</html>
