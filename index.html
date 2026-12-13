@@ -21,13 +21,14 @@
         "name": "Dan Bollwerk",
         "url": "https://danbollwerk.com",
         "jobTitle": "Previsualization, Layout & Virtual Production Artist",
-        "email": "dan@danbollwerk.com",
+        "email": "danbollwerk@gmail.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Los Angeles"
         },
         "sameAs": [
           "https://www.linkedin.com/in/danbollwerk/",
+          "https://www.instagram.com/d_bollwerk/",
           "https://www.imdb.com/name/nm5634012/",
           "https://vimeo.com/dbollwerk"
         ],
@@ -72,7 +73,8 @@
       <li><a href="/film/">Film</a></li>
       <li><a href="/commercial/">Commercial</a></li>
       <li><a href="/lab/">Lab</a></li>
-      <li><a href="mailto:dan@danbollwerk.com">Contact</a></li>
+      <li><a href="/photography/">Photography</a></li>
+      <li><a href="mailto:danbollwerk@gmail.com">Contact</a></li>
     </ul>
   </nav>
 
@@ -91,7 +93,7 @@
             title="Dan Bollwerk — Featured demo reel">
           </iframe>
         </div>
-        <div class="live-bar">
+        <div class="live-bar" hidden>
           <button type="button" class="live-toggle" data-live-toggle aria-pressed="true" aria-controls="live-tc live-readout">
             <span class="switch" aria-hidden="true"><span class="switch-thumb"></span></span>
             <span class="live-toggle-label">Live Breakdown: <span data-live-state>ON</span></span>
@@ -105,7 +107,7 @@
             </span>
           </p>
         </div>
-        <div class="live-panel" id="live-readout" data-live-panel>
+        <div class="live-panel" id="live-readout" data-live-panel hidden>
           <div data-live-shot>
             <p class="shot-kicker" data-shot-kicker>Shot</p>
             <p class="live-label" data-shot-label>—</p>
@@ -125,7 +127,7 @@
         </div>
       </div>
 
-      <details class="sheet" open>
+      <details class="sheet" open hidden>
         <summary>
           <span class="summary-title">Full Breakdown Sheet</span>
           <span class="sheet-count" data-shot-count></span>
@@ -175,6 +177,12 @@
           <span class="door-copy">Short R&amp;D and tool-learning projects outside the main reels.</span>
           <span class="door-go">Open</span>
         </a>
+        <a class="door" href="/photography/">
+          <span class="door-index">04</span>
+          <span class="door-title">Photography</span>
+          <span class="door-copy">Landscape and personal photography. The first curated series is being added.</span>
+          <span class="door-go">Open</span>
+        </a>
       </div>
     </section>
   </main>
@@ -182,13 +190,15 @@
   <footer class="site-footer">
     <p class="footer-copy">&copy; 2026 Dan Bollwerk</p>
     <ul class="footer-links">
-      <li><a href="mailto:dan@danbollwerk.com">Email</a></li>
+      <li><a href="mailto:danbollwerk@gmail.com">Email</a></li>
       <li><a href="https://www.linkedin.com/in/danbollwerk/" target="_blank" rel="me noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/d_bollwerk/" target="_blank" rel="me noopener noreferrer">Instagram</a></li>
       <li><a href="https://www.imdb.com/name/nm5634012/" target="_blank" rel="me noopener noreferrer">IMDb</a></li>
       <li><a href="https://vimeo.com/dbollwerk" target="_blank" rel="me noopener noreferrer">Vimeo</a></li>
     </ul>
   </footer>
 
+  <script src="/js/site.js"></script>
   <script src="/js/reels-data.js"></script>
   <script src="/js/reel-player.js"></script>
   <script src="https://player.vimeo.com/api/player.js" async onload="window.initReelPlayer && window.initReelPlayer()"></script>

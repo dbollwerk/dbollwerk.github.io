@@ -2,9 +2,10 @@
 
 Senior Sequence Lead Artist, Previsualization, Layout & Virtual Production Artist. 15+ years across feature film, virtual production, commercials, and music videos. Los Angeles / remote-friendly.
 
-Contact: dan@danbollwerk.com
+Contact: danbollwerk@gmail.com
 IMDb: https://www.imdb.com/name/nm5634012/
 LinkedIn: https://www.linkedin.com/in/danbollwerk/
+Instagram: https://www.instagram.com/d_bollwerk/ (@d_bollwerk)
 Vimeo: https://vimeo.com/dbollwerk
 Site: https://danbollwerk.com/
 
@@ -14,7 +15,7 @@ Tools in development / R&D: ComfyUI (3D asset generation / BGP pipeline), Gaea (
 
 Leadership and technical strengths: team leadership and artist training; virtual production / Simulcam / Brainbar stage support; pipeline tool development; technical previs and motion-control blueprints.
 
-Reel timecode rows on the site are placeholders until real timestamps are supplied.
+Reel timecode rows publish once real timestamps are added in js/reels-data.js.
 
 ## Reels
 
@@ -142,3 +143,9 @@ Short R&D and tool-learning projects outside the main reels. https://danbollwerk
 - Custom workflow tooling and generative visual studies.
 - A kinetic DT Tower showcase is planned for Pass 2.
 - https://danbollwerk.com/lab/#ai-experiments
+
+## Photography
+
+Landscape and personal photography. The first curated series is being added.
+https://danbollwerk.com/photography/
+Instagram: https://www.instagram.com/d_bollwerk/ (@d_bollwerk)
