@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Landscape and personal photography by Dan Bollwerk. Los Angeles.">
+  <meta name="description" content="Photography by Dan Bollwerk — concerts, landscape, fine art, and weddings. Los Angeles.">
   <meta name="author" content="Dan Bollwerk">
   <meta name="theme-color" content="#080808">
   <title>Photography — Dan Bollwerk</title>
@@ -70,15 +70,57 @@
 
   <main class="page" id="content">
     <header class="page-header">
-      <p class="kicker">Landscape</p>
+      <p class="kicker">Selected</p>
       <h1>Photography</h1>
-      <p class="lede">Landscape and personal photography.</p>
-      <p class="lede gallery-pending" data-gallery-pending>The first curated series is being added.</p>
-      <p class="photo-ig"><a href="https://www.instagram.com/d_bollwerk/" target="_blank" rel="me noopener noreferrer">@d_bollwerk</a></p>
+      <p class="lede">Concerts, landscape, fine art, and weddings.</p>
     </header>
 
-    <p class="kicker preview-kicker" data-preview-kicker hidden>Preview ratios</p>
-    <div class="gallery" data-gallery></div>
+    <div class="photo-split" data-photo>
+      <aside class="photo-index">
+        <div class="photo-cats" role="tablist" aria-label="Categories" aria-orientation="vertical" data-cat-list>
+          <button class="photo-cat" type="button" role="tab" id="cat-all" aria-selected="true" tabindex="0" aria-controls="photo-wall" data-cat="all">
+            <span class="photo-cat-num">01</span>
+            <span class="photo-cat-name">All</span>
+          </button>
+          <button class="photo-cat" type="button" role="tab" id="cat-concert" aria-selected="false" tabindex="-1" aria-controls="photo-wall" data-cat="concert">
+            <span class="photo-cat-num">02</span>
+            <span class="photo-cat-name">Concert</span>
+          </button>
+          <button class="photo-cat" type="button" role="tab" id="cat-landscape" aria-selected="false" tabindex="-1" aria-controls="photo-wall" data-cat="landscape">
+            <span class="photo-cat-num">03</span>
+            <span class="photo-cat-name">Landscape</span>
+          </button>
+          <button class="photo-cat" type="button" role="tab" id="cat-fine-art" aria-selected="false" tabindex="-1" aria-controls="photo-wall" data-cat="fine-art">
+            <span class="photo-cat-num">04</span>
+            <span class="photo-cat-name">Fine Art</span>
+          </button>
+          <button class="photo-cat" type="button" role="tab" id="cat-wedding" aria-selected="false" tabindex="-1" aria-controls="photo-wall" data-cat="wedding">
+            <span class="photo-cat-num">05</span>
+            <span class="photo-cat-name">Wedding</span>
+          </button>
+          <button class="photo-cat" type="button" role="tab" id="cat-instagram" aria-selected="false" tabindex="-1" aria-controls="photo-wall" data-cat="instagram">
+            <span class="photo-cat-num">06</span>
+            <span class="photo-cat-name">Instagram</span>
+          </button>
+        </div>
+        <p class="photo-index-foot">
+          <a href="https://www.instagram.com/d_bollwerk/" target="_blank" rel="me noopener noreferrer">@d_bollwerk</a>
+        </p>
+      </aside>
+
+      <div class="photo-detail" id="photo-wall" role="tabpanel" aria-labelledby="cat-all">
+        <div class="mosaic-bar">
+          <p class="kicker" data-cat-label>All</p>
+          <button type="button" class="shuffle" data-shuffle hidden>Shuffle</button>
+        </div>
+        <p class="lede gallery-pending" data-gallery-pending>The first curated series is being added.</p>
+        <p class="photo-ig" data-ig-feature hidden>
+          <a href="https://www.instagram.com/d_bollwerk/" target="_blank" rel="me noopener noreferrer">@d_bollwerk</a>
+        </p>
+        <p class="kicker preview-kicker" data-preview-kicker hidden>Preview</p>
+        <div class="mosaic" data-gallery></div>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">

@@ -107,13 +107,15 @@ Edit `js/photos-data.js`. Put image files in `images/photography/`.
   height: 3000,
   alt: "What is in the frame",
   title: "Optional title",
-  location: "Optional place"
+  location: "Optional place",
+  category: "landscape" // concert, landscape, fine-art, wedding, instagram
+  // category: ["landscape", "fine-art"]  also works
 }
 ```
 
-Rows pack at each photo's real aspect ratio with a 6px gap, flush on both edges. Click a photo for the fullscreen viewer (previous, next, Escape).
+The wall is a shortest-column masonry. Wide screens use four columns with uneven widths, tablets two, and a narrow phone one. Gaps are 8px. Photos keep their real aspect ratio. The order is shuffled on each load. Shuffle builds a new order and a new set of column widths. The sidebar filters to All, Concert, Landscape, Fine Art, Wedding, or Instagram, and writes that choice into the URL hash. The fullscreen viewer (previous, next, Escape) steps through the photos currently on screen.
 
-Leave `photos` empty until a picture is ready. The public page then keeps the short note and the `@d_bollwerk` link. On localhost, or `?preview=1`, an empty list shows 16:9, 3:2, 4:5, 21:9, 2:3, and 1:1 ratio tiles so the packing can be checked.
+Leave `photos` empty until a picture is ready. The public page then keeps the sidebar, the short note, and `@d_bollwerk`. On localhost, or `?preview=1`, an empty list shows about twenty sample tiles across the five categories so the masonry, filter, shuffle, and viewer can be checked.
 
 ## Local preview
 
@@ -123,4 +125,4 @@ From the repository root:
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000/`, `/film/`, `/commercial/`, `/lab/`, and `/photography/`. Localhost shows preview breakdowns, Lab frames, and ratio tiles. Add `?preview=1` on any host to force that. Any other hostname, including danbollwerk.com, hides those until real shots, media, or photos are in the data files.
+Open `http://localhost:8000/`, `/film/`, `/commercial/`, `/lab/`, and `/photography/`. Localhost shows preview breakdowns, Lab frames, and photography sample tiles. Add `?preview=1` on any host to force that. Any other hostname, including danbollwerk.com, hides those until real shots, media, or photos are in the data files.

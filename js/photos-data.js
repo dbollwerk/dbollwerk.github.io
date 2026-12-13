@@ -1,8 +1,9 @@
 /* Photography for /photography/
  *
  * Add each finished photograph here, and put the file in images/photography/.
- * The gallery keeps the file's real aspect ratio. width and height are the
- * pixel size of the file so the rows can pack before the image loads.
+ * width and height are the pixel size of the file. The wall keeps that
+ * aspect ratio. category is one slug, or a list of them:
+ * concert, landscape, fine-art, wedding, instagram.
  *
  *   {
  *     src: "/images/photography/ridge.jpg",
@@ -10,13 +11,15 @@
  *     height: 3000,
  *     alt: "What is in the frame",
  *     title: "Optional title",
- *     location: "Optional place"
+ *     location: "Optional place",
+ *     category: "landscape"
  *   }
  *
  * Leave `photos` empty until there is a real picture to publish.
- * On danbollwerk.com an empty list shows only the page note.
- * On localhost, or any URL with ?preview=1, an empty list shows ratio tiles
- * so the justified rows can be checked.
+ * On danbollwerk.com an empty list shows the category sidebar, a short note,
+ * and the Instagram link. No sample tiles.
+ * On localhost, or any URL with ?preview=1, an empty list shows sample tiles
+ * so the masonry, categories, shuffle, and viewer can be checked.
  */
 (function () {
   "use strict";
