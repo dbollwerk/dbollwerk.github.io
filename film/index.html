@@ -21,13 +21,14 @@
         "name": "Dan Bollwerk",
         "url": "https://danbollwerk.com",
         "jobTitle": "Previsualization, Layout & Virtual Production Artist",
-        "email": "dan@danbollwerk.com",
+        "email": "danbollwerk@gmail.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Los Angeles"
         },
         "sameAs": [
           "https://www.linkedin.com/in/danbollwerk/",
+          "https://www.instagram.com/d_bollwerk/",
           "https://www.imdb.com/name/nm5634012/",
           "https://vimeo.com/dbollwerk"
         ],
@@ -72,7 +73,8 @@
       <li><a href="/film/" aria-current="page">Film</a></li>
       <li><a href="/commercial/">Commercial</a></li>
       <li><a href="/lab/">Lab</a></li>
-      <li><a href="mailto:dan@danbollwerk.com">Contact</a></li>
+      <li><a href="/photography/">Photography</a></li>
+      <li><a href="mailto:danbollwerk@gmail.com">Contact</a></li>
     </ul>
   </nav>
 
@@ -97,7 +99,7 @@
             title="Dan Bollwerk — Film reel">
           </iframe>
         </div>
-        <div class="live-bar">
+        <div class="live-bar" hidden>
           <button type="button" class="live-toggle" data-live-toggle aria-pressed="true" aria-controls="live-tc live-readout">
             <span class="switch" aria-hidden="true"><span class="switch-thumb"></span></span>
             <span class="live-toggle-label">Live Breakdown: <span data-live-state>ON</span></span>
@@ -111,7 +113,7 @@
             </span>
           </p>
         </div>
-        <div class="live-panel" id="live-readout" data-live-panel>
+        <div class="live-panel" id="live-readout" data-live-panel hidden>
           <div data-live-shot>
             <p class="shot-kicker" data-shot-kicker>Shot</p>
             <p class="live-label" data-shot-label>—</p>
@@ -131,7 +133,7 @@
         </div>
       </div>
 
-      <details class="sheet" open>
+      <details class="sheet" open hidden>
         <summary>
           <span class="summary-title">Full Breakdown Sheet</span>
           <span class="sheet-count" data-shot-count></span>
@@ -153,7 +155,7 @@
     <section class="shelf" aria-labelledby="film-work-heading">
       <div class="shelf-head">
         <h2 id="film-work-heading">Film, TV &amp; Cinematics</h2>
-        <p class="lede">Verified credits. Shot timecodes in the breakdown above stay placeholders until real timestamps are in.</p>
+        <p class="lede">Verified credits.</p>
       </div>
       <div class="work-grid">
         <article class="work-card credit-card">
@@ -170,7 +172,6 @@
               <li>Led the virtual production team across key sequences: scene development, virtual cameras, performance capture, and live-action/Simulcam shoots.</li>
               <li>Assembled foundational virtual sets (performance capture, animation, environments, lighting), rigged and animated real-time simulations (water, flight, particles/FX), supported Brainbar stage notes, mentored new artists, and partnered with dev teams on proprietary pipeline tools.</li>
             </ul>
-            <p class="media-reserve">Still / clip — add when ready</p>
           </div>
         </article>
         <article class="work-card credit-card">
@@ -187,7 +188,6 @@
               <li>Engineered postvis camera extensions stitching multiple live-action shots into a single continuous long-take sequence.</li>
               <li>Integrated CG elements into live-action plates.</li>
             </ul>
-            <p class="media-reserve">Still / clip — add when ready</p>
           </div>
         </article>
         <article class="work-card credit-card">
@@ -203,7 +203,6 @@
             <ul class="scope">
               <li>Translated hand-drawn 2D animation from After Effects compositions into Nuke composites for final vendor delivery.</li>
             </ul>
-            <p class="media-reserve">Still / clip — add when ready</p>
           </div>
         </article>
         <article class="work-card credit-card">
@@ -219,7 +218,6 @@
             <ul class="scope">
               <li>Developed sequence layouts, timing, and technical blueprints for complex live-action shoots.</li>
             </ul>
-            <p class="media-reserve">Still / clip — add when ready</p>
           </div>
         </article>
         <article class="work-card credit-card">
@@ -235,7 +233,6 @@
             <ul class="scope">
               <li>Translated storyboards into sequence layouts and camera choreography for the pilot's intro sequence.</li>
             </ul>
-            <p class="media-reserve">Still / clip — add when ready</p>
           </div>
         </article>
         <article class="work-card credit-card">
@@ -253,7 +250,6 @@
               <li>Skylanders Cinematic — Panda Panther, Mar 2013.</li>
               <li>Previs and character animation establishing pacing and visual style for these game cinematics.</li>
             </ul>
-            <p class="media-reserve">Still / clip — add when ready</p>
           </div>
         </article>
       </div>
@@ -263,13 +259,15 @@
   <footer class="site-footer">
     <p class="footer-copy">&copy; 2026 Dan Bollwerk</p>
     <ul class="footer-links">
-      <li><a href="mailto:dan@danbollwerk.com">Email</a></li>
+      <li><a href="mailto:danbollwerk@gmail.com">Email</a></li>
       <li><a href="https://www.linkedin.com/in/danbollwerk/" target="_blank" rel="me noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/d_bollwerk/" target="_blank" rel="me noopener noreferrer">Instagram</a></li>
       <li><a href="https://www.imdb.com/name/nm5634012/" target="_blank" rel="me noopener noreferrer">IMDb</a></li>
       <li><a href="https://vimeo.com/dbollwerk" target="_blank" rel="me noopener noreferrer">Vimeo</a></li>
     </ul>
   </footer>
 
+  <script src="/js/site.js"></script>
   <script src="/js/reels-data.js"></script>
   <script src="/js/reel-player.js"></script>
   <script src="https://player.vimeo.com/api/player.js" async onload="window.initReelPlayer && window.initReelPlayer()"></script>

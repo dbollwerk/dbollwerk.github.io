@@ -2,7 +2,8 @@
 
 > Senior Sequence Lead Artist, Previsualization, Layout & Virtual Production Artist. 15+ years across feature film, virtual production, commercials, and music videos. Los Angeles / remote-friendly.
 
-Contact: dan@danbollwerk.com
+Contact: danbollwerk@gmail.com
+Instagram: https://www.instagram.com/d_bollwerk/ (@d_bollwerk)
 
 ## Core software
 
@@ -22,10 +23,11 @@ Avatar Sequels, Aquaman, Mary Poppins Returns, Anchorman 2, Goliath Pilot, OK Go
 
 ## Pages
 
-- [Reel](https://danbollwerk.com/): current previs reel and live breakdown
+- [Reel](https://danbollwerk.com/): current previs reel
 - [Film](https://danbollwerk.com/film/): film, TV, and cinematic credits
 - [Commercial](https://danbollwerk.com/commercial/): commercials and music videos
 - [Lab](https://danbollwerk.com/lab/): R&D projects
+- [Photography](https://danbollwerk.com/photography/): concerts, landscape, portraits, fine art, and weddings
 - [Full archive](https://danbollwerk.com/llms-full.txt): verified credits and lab notes
 - [Profile JSON](https://danbollwerk.com/profile.json): structured profile
 
@@ -34,11 +36,12 @@ Avatar Sequels, Aquaman, Mary Poppins Returns, Anchorman 2, Goliath Pilot, OK Go
 - [Dan Bollwerk Previs Reel 2026](https://vimeo.com/1166152361) (player `1166152361`)
 - [Previs Reel 2015](https://vimeo.com/131703170) (player `131703170`)
 
-Shot-by-shot timecodes on the site are still placeholders.
+Shot-by-shot timecodes publish with a reel once the lineup is added in js/reels-data.js.
 
 ## Profiles
 
 - [IMDb](https://www.imdb.com/name/nm5634012/)
 - [LinkedIn](https://www.linkedin.com/in/danbollwerk/)
+- [Instagram](https://www.instagram.com/d_bollwerk/): @d_bollwerk
 - [Vimeo](https://vimeo.com/dbollwerk)
-- Email: dan@danbollwerk.com
+- Email: danbollwerk@gmail.com

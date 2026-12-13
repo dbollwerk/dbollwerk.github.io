@@ -4,8 +4,25 @@
 (function () {
   "use strict";
 
+  var isPreview = ["localhost", "127.0.0.1", ""].includes(location.hostname) || new URLSearchParams(location.search).get("preview") === "1";
+
   var root = document.querySelector("[data-lab]");
   if (!root) return;
+
+  var frames = root.querySelectorAll("[data-media-frame]");
+  for (var f = 0; f < frames.length; f++) {
+    var frame = frames[f];
+    var real = frame.querySelector("img[src], video[src], iframe[src]");
+    if (real) {
+      frame.hidden = false;
+      var frameLabel = frame.querySelector("[data-frame-label]");
+      if (frameLabel) frameLabel.remove();
+    } else if (isPreview) {
+      frame.hidden = false;
+    } else {
+      frame.remove();
+    }
+  }
 
   var list = root.querySelector(".lab-index");
   var tabs = Array.prototype.slice.call(root.querySelectorAll("[data-lab-id]"));

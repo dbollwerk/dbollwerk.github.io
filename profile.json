@@ -4,13 +4,15 @@
   "summary": "Previsualization, layout, and virtual production artist with 15+ years across feature film, virtual production, commercials, and music videos. Los Angeles / remote-friendly.",
   "location": "Los Angeles / remote-friendly",
   "contact": {
-    "email": "dan@danbollwerk.com"
+    "email": "danbollwerk@gmail.com"
   },
   "links": {
     "website": "https://danbollwerk.com",
     "imdb": "https://www.imdb.com/name/nm5634012/",
     "linkedin": "https://www.linkedin.com/in/danbollwerk/",
+    "instagram": "https://www.instagram.com/d_bollwerk/",
     "vimeo": "https://vimeo.com/dbollwerk",
+    "photography": "https://danbollwerk.com/photography/",
     "llms": "https://danbollwerk.com/llms.txt",
     "llmsFull": "https://danbollwerk.com/llms-full.txt"
   },
@@ -229,5 +231,10 @@
       "url": "https://danbollwerk.com/lab/#ai-experiments"
     }
   ],
-  "shotBreakdowns": "Placeholder timecodes only. Replace rows in js/reels-data.js when real timestamps exist."
+  "photography": {
+    "url": "https://danbollwerk.com/photography/",
+    "instagram": "https://www.instagram.com/d_bollwerk/",
+    "summary": "Concerts, landscape, portraits, fine art, and weddings. The first curated series is being added."
+  },
+  "shotBreakdowns": "Timecode rows appear on the site once real shots are added in js/reels-data.js."
 }

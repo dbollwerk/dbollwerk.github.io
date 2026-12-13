@@ -4,6 +4,8 @@
 (function () {
   "use strict";
 
+  var isPreview = ["localhost", "127.0.0.1", ""].includes(location.hostname) || new URLSearchParams(location.search).get("preview") === "1";
+
   var VIMEO_QUERY = "?title=0&byline=0&portrait=0&badge=0&autopause=0&color=b89a6e&dnt=1";
 
   var root = document.querySelector("[data-reel]");
@@ -39,11 +41,14 @@
   var hasPlayed = false;
 
   if (!data) {
-    writeEmptySheet("No reel configured for \"" + key + "\". Add it in js/reels-data.js.");
+    if (isPreview) writeEmptySheet("No reel configured for \"" + key + "\". Add it in js/reels-data.js.");
+    else omitBreakdown();
     return;
   }
 
-  shots = normalize(data.shots);
+  shots = normalize(data.shots).filter(function (shot) {
+    return isPreview || !shot.isPlaceholder;
+  });
 
   if (reelKicker && data.label) reelKicker.textContent = data.label;
   if (iframe && data.label) iframe.title = "Dan Bollwerk — " + data.label;
@@ -53,9 +58,14 @@
   }
   if (iframe && data.vimeoId) syncSrc(iframe, data.vimeoId);
 
-  buildSheet();
-  bindToggle();
-  applyReadout(0, findShot(0), "Ready");
+  if (!shots.length && !isPreview) {
+    omitBreakdown();
+  } else {
+    revealBreakdown();
+    buildSheet();
+    bindToggle();
+    applyReadout(0, findShot(0), "Ready");
+  }
 
   window.initReelPlayer = function () {
     attachPlayer();
@@ -143,6 +153,16 @@
     toggle.addEventListener("click", function () {
       setLive(toggle.getAttribute("aria-pressed") !== "true");
     });
+  }
+
+  function omitBreakdown() {
+    var nodes = root.querySelectorAll(".live-bar, [data-live-panel], .sheet");
+    for (var i = 0; i < nodes.length; i++) nodes[i].remove();
+  }
+
+  function revealBreakdown() {
+    var nodes = root.querySelectorAll(".live-bar, [data-live-panel], .sheet");
+    for (var i = 0; i < nodes.length; i++) nodes[i].hidden = false;
   }
 
   function setLive(on) {
@@ -282,7 +302,8 @@
         startSeconds: shot.startSeconds,
         endSeconds: typeof shot.endSeconds === "number" ? shot.endSeconds : null,
         role: shot.role || "",
-        tools: shot.tools || ""
+        tools: shot.tools || "",
+        isPlaceholder: shot.isPlaceholder === true
       };
     }).sort(function (a, b) {
       return a.startSeconds - b.startSeconds;
